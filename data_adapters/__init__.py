@@ -1,0 +1,1 @@
+# Data adapters for different ECG datasets (MIMIC, PTB-XL, CPSC2020, etc.)
